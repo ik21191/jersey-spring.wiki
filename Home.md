@@ -15,3 +15,5 @@ REST allows that resources have different representations, e.g., text, XML, JSON
 **@QueryParam**
 
 **@HeaderParam**
+
+**Returning whatever**: When returning an instance of a class which is annotated with **XmlRootElement**, Jersey takes care of determining the return type, and converting the object into the required representation. No fuss, no muss needed.
