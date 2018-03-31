@@ -5,3 +5,9 @@ In a REST based architecture everything is a resource. A resource is accessed vi
 Every resource should support the HTTP common operations. Resources are identified by global IDs (which are typically URIs).
 
 REST allows that resources have different representations, e.g., text, XML, JSON etc. The REST client can ask for a specific representation via the HTTP protocol (content negotiation).
+
+**@PathParam**
+
+**@FormParam**
+
+**@QueryParam**
