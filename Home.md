@@ -17,3 +17,7 @@ REST allows that resources have different representations, e.g., text, XML, JSON
 **@HeaderParam**
 
 **Returning whatever**: When returning an instance of a class which is annotated with **XmlRootElement**, Jersey takes care of determining the return type, and converting the object into the required representation. No fuss, no muss needed.
+
+_**How to use the @Context annotation**_ : This annotation can be used to get servlet-api specific object like HttpServletRequest, HttpServletResponse, ServletConfig, ServletContext to the currently executing Rest End Point 
+
+_**Reference**_ : https://readlearncode.com/java-ee/what-is-javax-ws-rs-core-context-httpheaders-and-uriinfo/
