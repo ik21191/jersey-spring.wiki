@@ -21,3 +21,5 @@ REST allows that resources have different representations, e.g., text, XML, JSON
 _**How to use the @Context annotation**_ : This annotation can be used to get servlet-api specific object like HttpServletRequest, HttpServletResponse, ServletConfig, ServletContext to the currently executing Rest End Point 
 
 _**Reference**_ : https://readlearncode.com/java-ee/what-is-javax-ws-rs-core-context-httpheaders-and-uriinfo/
+
+Questions: https://www.wisdomjobs.com/e-university/restful-java-web-services-interview-questions.html
