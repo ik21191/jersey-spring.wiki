@@ -1,5 +1,7 @@
 _**What is REST**_ : _**REST**_ is an architectural style which is based on web-standards and the _**HTTP**_ protocol. 
 
+Web Standards: Web standards are rules and guidelines established by the World Wide Web Consortium (W3C) developed to promote consistency in the design code which makes up a web page. Without getting technical, simply it's the guideline for the mark-up language which determines how a web page. displays in a visitor's browser window.
+
 In a REST based architecture everything is a resource. A resource is accessed via a common interface based on the HTTP standard methods. In a REST based architecture you have a REST server which provides access to the resources. A REST client can access and modify the REST resources.
 
 Every resource should support the HTTP common operations. Resources are identified by global IDs (which are typically URIs).
