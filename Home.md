@@ -27,3 +27,5 @@ Questions: https://www.wisdomjobs.com/e-university/restful-java-web-services-int
 _**What is JAX-RS and Jersey**_ : JAX-RS is an specification (just a definition) and Jersey is a JAX-RS implementation.
 
 _**The real example**_: Imagine that there is a benevolent organization that creates (and gives away for free) designs for cars. Manufacturers around the world recognize that those designs are good and implement real cars based on those designs. Well, JAX-RS is just like a plan or design on how to build RESTful APIs, and software manufacturers recognize it and implement those ideas with real RESTful APIs, one of this is called Jersey, but there are others (i.e. RESTEasy). Just as many other manufacturers besides Toyota may use the designs to create their own version of cars.
+
+https://www.quora.com/in/In-simple-terms-what-is-JAX-RS-and-Jersey-in-the-context-of-restful-web-services-using-Java
