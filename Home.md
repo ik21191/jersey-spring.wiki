@@ -33,3 +33,5 @@ https://www.quora.com/in/In-simple-terms-what-is-JAX-RS-and-Jersey-in-the-contex
 _**Exception Handling**_: https://www.java4s.com/web-services/exception-handling-in-restful-web-services-jax-rs-with-jersey/
 
 **ResourceConfig** : https://stackoverflow.com/questions/45625925/what-exactly-is-the-resourceconfig-class-in-jersey-2
+
+https://blog.dejavu.sk/2013/11/19/registering-resources-and-providers-in-jersey-2/
