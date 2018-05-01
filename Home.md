@@ -31,3 +31,5 @@ _**The real example**_: Imagine that there is a benevolent organization that cre
 https://www.quora.com/in/In-simple-terms-what-is-JAX-RS-and-Jersey-in-the-context-of-restful-web-services-using-Java
 
 _**Exception Handling**_: https://www.java4s.com/web-services/exception-handling-in-restful-web-services-jax-rs-with-jersey/
+
+**ResourceConfig** : https://stackoverflow.com/questions/45625925/what-exactly-is-the-resourceconfig-class-in-jersey-2
